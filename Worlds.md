@@ -1,6 +1,4 @@
-# Worlds
-
-Levels/Stages are spread across 7 worlds.
+Levels _(Stages)_ are spread across 7 worlds.
 
 ## World Names
 1. Toad Isles
@@ -11,7 +9,7 @@ Levels/Stages are spread across 7 worlds.
 6. Sanctuary
 7. Outer Darkness
 
-## Bosses
+## World Bosses
 
 | World # | World Name         |  Boss            |
 |:-------:|--------------------|------------------|
