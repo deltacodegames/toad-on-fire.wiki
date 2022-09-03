@@ -1,4 +1,4 @@
-# Appendix I \| List of Inventory IDs
+# Appendix I (List of Inventory IDs)
 
 ## Persistent Items _(stored in game-save file)_
 
