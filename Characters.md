@@ -4,7 +4,7 @@
 | Smokey         | Toad   | Primary Protagonist      |
 | Baxter         | Frog   | Primary Antagonist       |
 | Onyx           | Wizard | Friendly Wizard and Ally |
-| Edison         | Toad   | Toad Farm Manager        |
+| Edison         | Toad   | Smokey's Supervisor      |
 | Ember          | Toad   | Edison's Daughter        |
 
 ## Merchants
