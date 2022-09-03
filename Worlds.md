@@ -3,6 +3,6 @@
 2. Blazing Beaches
 3. Whirlpool Wetlands
 4. Color Country
-5. Skydome Shield Generators
+5. Wind Turbines
 6. Sanctuary
 7. Outer Darkness
