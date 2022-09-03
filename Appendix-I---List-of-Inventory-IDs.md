@@ -9,7 +9,7 @@
 | 1  | `armor`        | Armor QTY/HP                                            | _Integer_           |
 | 2  | `backpack`     | Has backpack for extended grenade max qty               | _`1`=yes \| `0`=no_ |
 | 3  | `carry_sprite` | Sprite ID of item player has in-hand                    | _Used when carrying a key_ |
-| 4  |  `coffee`      | Has bag of coffee from Louie's Pub                      | _Not implemented_   |
+| 4  | `coffee`       | Has bag of coffee from Louie's Pub                      | _Not implemented_   |
 | 5  | `coolant`      | Present coolant QTY                                     | _Integer_           |
 | 6  | `crystals`     | Bitfield of sky crystals player has acquired            | _Crystal number corresponds to position in bitfield (rightmost)_ |
 | 7  | `equipped`     | Inventory ID of weapon player is presently armed with   | _Integer_           |
@@ -41,12 +41,12 @@
 | 28 | `boom_count`          | Explosion counter for end-of-boss effects               | _Integer_           |
 | 29 | `bubble`              | Presently surrounded in "air bubble" sprite             | _`1`=yes \| `0`=no_ |
 | 30 | `cannonballing`       | Presently volleying forward as a fireball of death      | _`1`=yes \| `0`=no_ |
-| 31 | `captives`            | . . .                                                   | n/a                 |
-| 32 | `drts_shld_idxptr`    | . . .                                                   | n/a                 |
+| 31 | `captives`            | Remaining captives to rescue (I think)                  | _Not implemented_   |
+| 32 | `drts_shld_idxptr`    | Pointer to dart that was reflected by shield (I think)  | _Integer representing dart index_ |
 | 33 | `heatbar`             | Present heat-bar value                                  | _0 to 100 (I think)_ |
 | 34 | `heatbar_breached`    | Weapon overheated                                       | _`1`=yes \| `0`=no_ |
 | 35 | `heatbar_flux_qty`    | Units heat-bar is changing per cycle                    | _Integer_           |
-| 36 | `heatbar_flux_sign`   | Direction heat-bar is changing                          | _`+1`=heating \| `-1`=cooling, `0`=neutral_ |
+| 36 | `heatbar_flux_sign`   | Direction heat-bar is changing                          | _`+1`=heating \| `-1`=cooling | `0`=neutral_ |
 | 37 | `jetpack`             | Has jetpack                                             | _`1`=yes \| `0`=no_ |
 | 38 | `jetpack_boost`       | Has jetpack booster (allows player to jet faster)       | _`1`=yes \| `0`=no_ |
 | 39 | `jetpack_adrift`      | Used in ending scenes - means player is spinning slowly | _`1`=yes \| `0`=no_ |
@@ -65,9 +65,9 @@
 | 52 | `powtmr_rootbeer`     | Seconds remaining until Root Beer Powerup expires       | _Integer_           |
 | 53 | `powtmr_triad`        | Seconds remaining until Triple-Fire Powerup expires     | _Integer_           |
 | 54 | `equipped_spell`      | Present spell that wizard is casting/about-to-cast      | _Integer_           |
-| 55 | `sprite`              | . . .                                                   | n/a                 |
-| 56 | `strafe_mode`         | . . .                                                   | n/a                 |
-| 57 | `swap_x`              | . . .                                                   | n/a                 |
-| 58 | `swap_y`              | . . .                                                   | n/a                 |
-| 59 | `unit_w`              | . . .                                                   | n/a                 |
-| 60 | `unit_h`              | . . .                                                   | n/a                 |
+| 55 | `sprite`              | Deprecated                                              | _Not implemented_   |
+| 56 | `strafe_mode`         | Presently using strafe action                           | _`1`=yes \| `0`=no_ |
+| 57 | `swap_x`              | X-coord of grid to be swapped (used to teleport chests) | _Integer_           |
+| 58 | `swap_y`              | Y-coord of grid to be swapped (used to teleport chests) | _Integer_           |
+| 59 | `unit_w`              | Deprecated                                              | _Not implemented_   |
+| 60 | `unit_h`              | Deprecated                                              | _Not implemented_   |
