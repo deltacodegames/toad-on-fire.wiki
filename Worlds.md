@@ -5,4 +5,4 @@
 4. Color Country
 5. Skydome Shield Generators
 6. Sanctuary
-7. Orbital Derelicts
+7. Orbital Shelters
