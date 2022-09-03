@@ -9,7 +9,7 @@
 
 # Supporting Characters
 
-### Merchants
+## Merchants
 | Character Name | Kind      | Description          |
 |----------------|-----------| ---------------------|
 | Fenris         | Groundhog | Merchant _(world 1)_ |
@@ -22,7 +22,7 @@
 | Phoebe         | Groundhog | Merchant _(world 4)_ |
 | Slippy         | Groundhog | Merchant _(world 4)_ |
 
-### Other NPCs
+## Other NPCs
 | Character Name | Kind      | Description               |
 |----------------|-----------| --------------------------|
 | Hawkins        | Toad      | Customer _(world 2)_ Expo |
