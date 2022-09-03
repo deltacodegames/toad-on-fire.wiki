@@ -1,4 +1,4 @@
-# Main Characters
+## Main Characters
 | Character Name | Kind   | Description              |
 |----------------|--------| -------------------------|
 | Smokey         | Toad   | Primary Protagonist      |
@@ -6,8 +6,6 @@
 | Onyx           | Wizard | Friendly Wizard and Ally |
 | Edison         | Toad   | Toad Farm Manager        |
 | Ember          | Toad   | Edison's Daughter        |
-
-# Supporting Characters
 
 ## Merchants
 | Character Name | Kind      | Description          |
