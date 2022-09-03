@@ -10,7 +10,7 @@
 | 4  |  *`coffee`*    | Has bag of coffee from Louie's Pub                      | _`Not implemented`_ |
 | 5  | `coolant`      | Present coolant QTY                                     | _Integer_           |
 | 6  | `crystals`     | Bitfield of sky crystals player has acquired            | _Crystal number corresponds to position in bitfield (rightmost)_ |
-| 7  | `equipped`     | Inventory ID of weapon player is currently armed with   | _Integer_           |
+| 7  | `equipped`     | Inventory ID of weapon player is presently armed with   | _Integer_           |
 | 8  | `firebomb`     | Fictitious bomb of devastation                          | _`Not implemented`_ |
 | 9  | `grenades`     | Present grenade QTY                                     | _Integer_           |
 | 10 | `gunchaos`     | Has Chaos Gun                                           | _`Not implemented`_ |
