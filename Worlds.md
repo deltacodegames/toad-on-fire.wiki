@@ -3,6 +3,6 @@
 2. Blazing Beaches
 3. Whirlpool Wetlands
 4. Color Country
-5. Vapor Trails
-6t. Sky Sanctuary
+5. Skydome Shield Generators
+6. Sanctuary
 7. Parade of Satellites
