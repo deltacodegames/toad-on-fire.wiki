@@ -5,4 +5,4 @@
 4. Color Country
 5. Skydome Shield Generators
 6. Sanctuary
-7. Parade of Satellites
+7. Orbital Derelicts
