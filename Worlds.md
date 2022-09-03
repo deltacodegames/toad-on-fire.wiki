@@ -1,4 +1,4 @@
-# World Names
+## World Names
 1. Toad Isles
 2. Blazing Beaches
 3. Whirlpool Wetlands
