@@ -7,7 +7,7 @@
 | 1  | `armor`        | Armor QTY/HP                                            | _Integer_           |
 | 2  | `backpack`     | Has backpack for extended grenade max qty               | _`1`=yes \| `0`=no_ |
 | 3  | `carry_sprite` | Sprite ID of item player has in-hand                    | _Used when carrying a key_ |
-| 4  |  *`coffee`*    | Has bag of coffee from Louie's Pub                      | _`Not implemented`_ |
+| 4  |  `coffee`      | Has bag of coffee from Louie's Pub                      | _`Not implemented`_ |
 | 5  | `coolant`      | Present coolant QTY                                     | _Integer_           |
 | 6  | `crystals`     | Bitfield of sky crystals player has acquired            | _Crystal number corresponds to position in bitfield (rightmost)_ |
 | 7  | `equipped`     | Inventory ID of weapon player is presently armed with   | _Integer_           |
