@@ -7,14 +7,14 @@
 | 1  | `armor`        | Armor QTY/HP                                            | _Integer_           |
 | 2  | `backpack`     | Has backpack for extended grenade max qty               | _`1`=yes \| `0`=no_ |
 | 3  | `carry_sprite` | Sprite ID of item player has in-hand                    | _Used when carrying a key_ |
-| 4  |  `coffee`      | Has bag of coffee from Louie's Pub                      | _`Not implemented`_ |
+| 4  |  `coffee`      | Has bag of coffee from Louie's Pub                      | _Not implemented_ |
 | 5  | `coolant`      | Present coolant QTY                                     | _Integer_           |
 | 6  | `crystals`     | Bitfield of sky crystals player has acquired            | _Crystal number corresponds to position in bitfield (rightmost)_ |
 | 7  | `equipped`     | Inventory ID of weapon player is presently armed with   | _Integer_           |
-| 8  | `firebomb`     | Fictitious bomb of devastation                          | _`Not implemented`_ |
+| 8  | `firebomb`     | Fictitious bomb of devastation                          | _Not implemented_ |
 | 9  | `grenades`     | Present grenade QTY                                     | _Integer_           |
-| 10 | `gunchaos`     | Has Chaos Gun                                           | _`Not implemented`_ |
-| 11 | `gun_ember`    | Has Ember Gun                                           | _`Not implemented`_ |
+| 10 | `gunchaos`     | Has Chaos Gun                                           | _Not implemented_ |
+| 11 | `gun_ember`    | Has Ember Gun                                           | _Not implemented_ |
 | 12 | `gun_flame`    | Has Flamethrower                                        | _`1`=yes \| `0`=no_ |
 | 13 | `gun_grenade`  | Has Grenade Launcher _(required to throw grenades)_     | _`1`=yes \| `0`=no_ |
 | 14 | `gun_laser`    | Has Laser gun                                           | _Not implemented_   |
