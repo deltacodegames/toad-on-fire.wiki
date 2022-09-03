@@ -1,8 +1,6 @@
-# Appendix I
+# Appendix I -List of Inventory IDs
 
-## List of Inventory IDs
-
-### Persistent Items _(stored in game-save file)_
+## Persistent Items _(stored in game-save file)_
 
 | ID | Code           | Description                                             | Notes               |
 |----|----------------|---------------------------------------------------------|---------------------|
@@ -32,7 +30,7 @@
 | 24 | `xp_level`     | Present XP level                                        | _Integer_           |
 | 25 | `xp_level_max` | Maximum XP level                                        | _Integer_           |
 
-### Temp Items _(lost when exiting stage)_
+## Temp Items _(lost when exiting stage)_
 
 | ID | Code                  | Description                                             | Notes               |
 |----|-----------------------|---------------------------------------------------------|---------------------|
